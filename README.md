@@ -6,22 +6,6 @@ Lately that means research projects where the code has to meet the real world: v
 
 ---
 
-#### What I'm working on
-
-**GermoVision** · Python, PyTorch · *private for now*<br>
-Forecasting how fast a new pathogen lineage spreads in its first two to three weeks, using public genomic surveillance data. That early window is exactly where existing methods fail and where public-health decisions get made.
-
-**[NextAntique](https://github.com/Blinchikee0/NextAntique)** · Python, hardware, CAD<br>
-An autonomous station that monitors cultural heritage sites and forecasts deterioration risk 7 days ahead: water at the foundation, freeze–thaw, salt, wind. Team CyberCrafters.
-
-**[SepRx](https://github.com/Blinchikee0/SepRx)** · Python, hardware<br>
-A research concept for catching septic shock early: a forearm patch that measures how fast tissue recovers after a short squeeze, plus a blood test that tells which immune state the patient is in. Research code, not a medical device.
-
-**[Kepli.kz](https://kepli-pi.vercel.app)** · TypeScript, Next.js, PostgreSQL<br>
-Safe deals for people who sell through WhatsApp, Instagram and Telegram: the buyer's money waits until the order arrives. Seller cabinet, deal pages and an admin panel, in Kazakh, Russian and English.
-
----
-
 #### What I work with
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
