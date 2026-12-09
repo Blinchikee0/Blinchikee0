@@ -2,47 +2,37 @@
 
 I'm a school student from Aktobe, Kazakhstan. I build things for olympiads, competitions and science fairs, and sometimes just because an idea won't leave me alone.
 
-That usually means a bit of everything: a Unity game about a scientist, firmware for a WRO robot, a sensor station that watches old monuments crumble, a Telegram bot that takes coffee orders. I like projects where the code has to meet the real world.
-
-**Right now:** getting our robot ready for WRO Future Engineers and polishing a game about Kanysh Satpayev.
+Lately that means research projects where the code has to meet the real world: viral genomes, patients in septic shock, old monuments falling apart, and people trying not to get scammed when they buy something on Instagram.
 
 ---
 
-#### Things I've made
+#### What I'm working on
 
-**[Phenomenon](https://github.com/Blinchikee0/Phenomenon)** · C#, Unity<br>
-A third-person 3D game about Kanysh Satpayev, from the Zhezkazgan steppe in 1928 to the Academy of Sciences. Low-poly, Soviet poster style, fully voiced in Kazakh.
+**GermoVision** · Python, PyTorch · *private for now*<br>
+Forecasting how fast a new pathogen lineage spreads in its first two to three weeks, using public genomic surveillance data. That early window is exactly where existing methods fail and where public-health decisions get made.
 
-**[NextAntique](https://github.com/Blinchikee0/NextAntique)** · Python, hardware<br>
-An autonomous station that monitors heritage sites and forecasts deterioration risk 7 days ahead. Team CyberCrafters.
+**[NextAntique](https://github.com/Blinchikee0/NextAntique)** · Python, hardware, CAD<br>
+An autonomous station that monitors cultural heritage sites and forecasts deterioration risk 7 days ahead: water at the foundation, freeze–thaw, salt, wind. Team CyberCrafters.
 
-**[WRObot](https://github.com/Blinchikee0/Wrobot_FutureEngineers)** · C++, ESP32-S3, OpenMV<br>
-Our robot for WRO Future Engineers (senior group): main controller firmware and camera vision.
+**[SepRx](https://github.com/Blinchikee0/SepRx)** · Python, hardware<br>
+A research concept for catching septic shock early: a forearm patch that measures how fast tissue recovers after a short squeeze, plus a blood test that tells which immune state the patient is in. Research code, not a medical device.
 
-**[SepRx](https://github.com/Blinchikee0/SepRx)** · Python<br>
-A research concept for catching septic shock early: a forearm patch that measures how fast tissue recovers, plus immune state typing. Research code, not a medical device.
-
-**[Your robot vacuum is guessing](https://blinchikee0.github.io/robot-vacuum-guessing/)** · JavaScript<br>
-An interactive simulator of Monte Carlo localization. Blind the robot, make the floor slippery, kidnap it, and watch it find itself again.
-
-**[IT Events Calendar](https://blinchikee0.github.io/EventCalendar/)** · JavaScript, Firebase<br>
-Olympiads, hackathons and IT events for students in Aktobe, all in one calendar.
-
-**[Telegram Shop Bot](https://github.com/Blinchikee0/telegram-shop-bot)** and **[AI Support Bot](https://github.com/Blinchikee0/ai-support-bot)** · Python<br>
-A shop that lives inside Telegram, and a support assistant that answers only from the company's own FAQ.
+**[Kepli.kz](https://kepli-pi.vercel.app)** · TypeScript, Next.js, PostgreSQL<br>
+Safe deals for people who sell through WhatsApp, Instagram and Telegram: the buyer's money waits until the order arrives. Seller cabinet, deal pages and an admin panel, in Kazakh, Russian and English.
 
 ---
 
 #### What I work with
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![Unity](https://img.shields.io/badge/Unity-222222?style=flat-square&logo=unity&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white)
-![Blender](https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=white)
 
 ---
 
