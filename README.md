@@ -47,7 +47,18 @@ A shop that lives inside Telegram, and a support assistant that answers only fro
 ---
 
 <p>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Blinchikee0&theme=default" height="165" alt="GitHub stats" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Blinchikee0&theme=default" height="165" alt="Most used languages" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Blinchikee0&theme=github_dark" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Blinchikee0&theme=github" height="165" alt="GitHub stats" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Blinchikee0&theme=github_dark" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Blinchikee0&theme=github" height="165" alt="Most used languages" />
+  </picture>
 </p>
-<img src="https://streak-stats.demolab.com?user=Blinchikee0&hide_border=true" alt="GitHub streak" />
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Blinchikee0&theme=github-dark-blue&hide_border=true" />
+    <img src="https://streak-stats.demolab.com?user=Blinchikee0&hide_border=true" height="190" alt="GitHub streak" />
+  </picture>
+</p>
